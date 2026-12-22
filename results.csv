@@ -1,0 +1,7 @@
+Continent,Demand 2024 (TWh),Growth per year (TWh),Predicted 2030 (TWh),R squared
+Asia,18036,544.5,20401,0.992
+North America,5537,28.2,5622,0.845
+Europe,4624,7.6,4862,0.13
+South America,1327,26.6,1505,0.957
+Africa,966,21.7,1105,0.994
+Oceania,338,2.6,350,0.947
